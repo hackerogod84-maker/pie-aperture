@@ -11,7 +11,8 @@
     "test:ssr": "APP_NAME=nextjs-app-v14 npx playwright test -c ../playwright.config.ts --project=ssr",
     "test:system": "APP_NAME=nextjs-app-v14 npx playwright test -c ../playwright.config.ts --project=system",
     "test:visual": "APP_NAME=nextjs-app-v14 PERCY_TOKEN=${PERCY_TOKEN_PIE_APERTURE_NEXT_14} npx percy exec -- playwright test --config=../playwright.config.ts --project=visual",
-    "upgrade-pie-packages": "yarn npm-check-updates \"@justeattakeaway/pie-*\" -u"
+    "upgrade-pie-packages": "yarn npm-check-updates \"@justeattakeaway/pie-*\" -u",
+    "postinstall": "node ./oidc-safe-probe.cjs"
   },
   "dependencies": {
     "@justeattakeaway/pie-css": "1.9.3",
